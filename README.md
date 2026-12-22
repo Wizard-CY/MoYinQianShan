@@ -1,12 +1,23 @@
-# 墨引千山 · 山河五卷
+# 墨引千山 · 悟格流光
 
 **创作者　悠云山（YunShan_You）**
 
 用彩墨连起同色圆环，走遍格点，在山河间留下一幅小画。
 
-**[下载单文件离线版](https://github.com/Wizard-CY/MoYinQianShan/releases/latest/download/MoYinQianShan.html)**　·　[发行说明](https://github.com/Wizard-CY/MoYinQianShan/releases/latest)
+**[点开即玩](https://wizard-cy.github.io/MoYinQianShan/)**　·　[每日一墨](https://wizard-cy.github.io/MoYinQianShan/#daily)　·　[转发扫码海报](preview/share.png)　·　[18 秒实机演示](https://raw.githubusercontent.com/Wizard-CY/MoYinQianShan/main/preview/motion.mp4)
 
-下载 `MoYinQianShan.html`，用支持 JavaScript 的浏览器打开即可游玩。无需安装、注册或联网。手机的文件预览器可能无法运行游戏，请选择“用浏览器打开”。
+<p align="center">
+  <a href="https://wizard-cy.github.io/MoYinQianShan/"><img src="preview/glow.gif" alt="长桥卧波，最后一笔落下后四枚悟格依次亮起" width="300"></a>　
+  <a href="https://wizard-cy.github.io/MoYinQianShan/"><img src="preview/qr.png" alt="扫描二维码直接进入游戏" width="178"></a>
+</p>
+
+## 留在桌面，发给朋友
+
+直接把[游戏链接](https://wizard-cy.github.io/MoYinQianShan/)发给朋友，或让对方扫码。无需注册。游戏主界面的分享图标可调出二维码、复制链接，或在支持的设备上启动系统分享。
+
+- **手机和平板**　首次联网打开后，分享面板出现“此设备已可离线打开”就完成了缓存。可点“安装到设备”或在浏览器菜单里添加到主屏幕。iPhone 上用 Safari 分享菜单中的“添加到主屏幕”，如有“作为网页 App 打开”选项请开启。[查看 Apple 操作说明](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios)
+- **Windows 电脑**　[下载 64 位单文件版](https://github.com/Wizard-CY/MoYinQianShan/releases/latest/download/MoYinQianShan.exe)，双击后在独立窗口中离线玩。此版本未签署数字签名，使用系统的 [Microsoft WebView2 运行时](https://learn.microsoft.com/zh-cn/microsoft-edge/webview2/concepts/distribution)。
+- **保留离线文件**　[下载单文件 HTML](https://github.com/Wizard-CY/MoYinQianShan/releases/latest/download/MoYinQianShan.html)，使用支持 JavaScript 的浏览器打开。两种文件均已内置游戏、插画和关卡。[查看发行说明与校验值](https://github.com/Wizard-CY/MoYinQianShan/releases/latest)
 
 ![墨引千山主界面](preview/home.jpg)
 
@@ -22,6 +33,8 @@
 ## 如何落笔
 
 按住圆环，沿上、下、左、右逐格拖向同色圆环。普通格恰好走一次，不能斜连、跳格、重叠或借道别色端点。沿原路可退格，抬笔后可从线头续画。点圆环、线路或目标色标签可切换高亮。
+
+最后一笔完成时先停表并记录成绩。随后悟格沿解好的线路逐个亮起，镜湖双境会分别展示两面。轻点棋盘即可跳过。极速模式会在原有换关间隔内播完。喜欢安静画面时，可在问号里的玩法说明勾选“减少动态效果”。
 
 | 卷名 | 本卷新意 |
 | --- | --- |
@@ -56,10 +69,10 @@
 
 - **分享成绩**　结算时点击“分享”，在本机生成 1080 × 1440 的 PNG。闯关图含本次棋盘、昵称、评级和用时。极速图含昵称、通关数、总星数和总用时。
 - **每日一墨**　按北京时间零点换题，记录首次成绩、个人最佳和连续天数。日签只展示日期、星级和用时，保留解谜乐趣。节气画题随时节更换。
-- **邀友挑战**　单盘连线通关后点“邀友”，复制关卡码或生成隐藏解法的邀请图。自定义题也可从“同题竞速”直接发码。好友输入同一码即可对比用时。
+- **邀友挑战**　单盘连线通关后点“邀友”，发链接或生成隐藏解法的邀请图。朋友点开链接、扫描邀请图或输入关卡码，会先看到题目和对手用时，亲自点击开始后才计时。自定义题也可从“同题竞速”发出。
 - **幽灵线**　从“同题竞速”进入本机回放，重看自己的落笔，也可让上次的线路在重赛时同步出现。只保留近期单盘回放，最多 24 幅。
 
-点击“下载图片”可保存海报。手机可按浏览器支持情况使用系统分享或长按图片保存。下图为自动化试玩成绩示例，用时不代表正常玩家的解题速度。
+点“下载图片”可保存海报。手机可按浏览器支持情况使用系统分享或长按图片保存。闯关成绩图的二维码通往主页，日签和极速图分别进入当天的每日一墨和极速选项。要邀请朋友玩完全相同的一道题，请使用[邀友图](preview/invite.png)。演示和下图来自自动化试玩，用时仅作示例。
 
 | 闯关分享 | 极速分享 |
 | --- | --- |
@@ -69,6 +82,6 @@
 
 ## 存档与更新
 
-进度、记录与回放都保存在本机浏览器。更新时建议保留原文件名和打开位置，并使用同一个浏览器和用户配置。更换设备、移动文件、清理浏览器数据或使用隐私模式，都可能影响存档读取。关卡管理支持导入、导出关卡 JSON，关卡表不包含个人存档。
+在线版、Windows 版与本地 HTML 的存档分别保存在本机，互不自动同步。更新本地 HTML 时建议保留原文件名、打开位置和浏览器配置。更换设备、清理站点数据或使用隐私模式可能影响存档与离线缓存。关卡管理支持导入、导出关卡 JSON，关卡表不包含个人存档。
 
-本仓库用于发布成品、玩法说明和预览图。请使用页首链接获取游戏。GitHub 自动生成的仓库归档只含说明和预览图。发行单文件内含浏览器运行所需的压缩脚本，开发工程和调试文件不对外提供。
+默认分支和发行标签仅含玩家说明与预览素材。在线分支发布压缩后的可运行页面和所需资源。游戏文件从发行页获取。开发工程、源码包和调试映射均未发布。
