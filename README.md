@@ -4,7 +4,7 @@
 
 用彩墨连起同色圆环，走遍格点，在山河间留下一幅小画。
 
-**[点开即玩](https://wizard-cy.github.io/MoYinQianShan/)**　·　[每日一墨](https://wizard-cy.github.io/MoYinQianShan/#daily)　·　[转发扫码海报](preview/share.png)　·　[18 秒实机演示](https://raw.githubusercontent.com/Wizard-CY/MoYinQianShan/main/preview/motion.mp4)
+**[点开即玩](https://wizard-cy.github.io/MoYinQianShan/)**　·　[每日一墨](https://wizard-cy.github.io/MoYinQianShan/#daily)　·　[转发扫码海报](https://wizard-cy.github.io/MoYinQianShan/share.png)　·　[18 秒实机演示](https://wizard-cy.github.io/MoYinQianShan/motion.mp4)
 
 <p align="center">
   <a href="https://wizard-cy.github.io/MoYinQianShan/"><img src="preview/glow.gif" alt="长桥卧波，最后一笔落下后四枚悟格依次亮起" width="300"></a>　
